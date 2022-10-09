@@ -1,0 +1,1 @@
+* https://github.com/CMPUT301F22T20/Team20/wiki/How-to-use-team-colours-in-Figma
