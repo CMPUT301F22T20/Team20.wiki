@@ -5,7 +5,8 @@ This is the user interface mockups for the app.
 # Recipes
 <table>
   <tr>
-    <td valign="top">![Recipe List](https://user-images.githubusercontent.com/114539416/195217438-e9d8bc3b-d66e-4503-aca9-bd4f103dbc33.png)</td>
+    
+![Recipe List](https://user-images.githubusercontent.com/114539416/195217438-e9d8bc3b-d66e-4503-aca9-bd4f103dbc33.png)
   </tr>
 </table>
 
