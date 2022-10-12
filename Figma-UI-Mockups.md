@@ -1,5 +1,11 @@
 This is the user interface mockups for the app.
 
+## Design choices
+- Add for list view pages will be in the top corner on the title row
+- Delete and edit for lists
+  - If we have a lot of information we will use a new page with an edit button in the bottom corner
+  - If we have less information we can put it in an expand under the row
+
 # Ingredient Storage
 
 # Recipes
