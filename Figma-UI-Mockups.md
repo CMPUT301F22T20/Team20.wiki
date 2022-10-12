@@ -5,6 +5,7 @@ This is the user interface mockups for the app.
 - Delete and edit for lists
   - If we have a lot of information we will use a new page with an edit button in the bottom corner
   - If we have less information we can put it in an expand under the row
+- Bottom bar should be present in all main list view pages
 
 # Ingredient Storage
 
