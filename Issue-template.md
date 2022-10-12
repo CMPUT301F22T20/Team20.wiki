@@ -30,4 +30,4 @@ There are other fields that need to be filled out when creating a ticket, notabl
   - Sprint tags if the sprint in which we will accomplish this work is known
   - Feature, task, or bug flags based on the work to be accomplished in the issue
 - A risk level, which is an estimate of how much volatility is involved in the ticket and how important it is to complete. Risk becomes higher when we have less time to accomplish a task, when there is uncertainty in implementation, and when it is not simple to know how much time something will take to code.
-- A milestone (will we accomplish this by the Midway stage or by the Final-Checkpoint)? 
+- A milestone (will we accomplish this by the midway stage or by the final-checkpoint)? 
