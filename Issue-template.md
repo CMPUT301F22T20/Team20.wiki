@@ -1,6 +1,5 @@
 # Issue Template
 
----
 ## Description
 
 Describe what is to be done in the issue from the perspective of a user
@@ -19,7 +18,7 @@ Questions that we have when creating the issue. These are things that will need 
 ## Depends on
 
 - Use (#ISSUE ID) in order to link the issues that this one depends on
----
+
 
 # Add Issue Context
 
