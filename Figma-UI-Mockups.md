@@ -46,7 +46,7 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png)
+![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png "us03.01.01 click on +")
   </td>
   <td>
 
