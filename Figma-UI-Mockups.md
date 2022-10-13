@@ -54,15 +54,21 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)
+|![image](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)|
+|:--:|
+|<b>US03.01.01: Click on Add ingredient </b>|
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642668-1573fd1c-33d2-4a97-a558-5045d51846c7.png)
+|![image](https://user-images.githubusercontent.com/74224539/195642668-1573fd1c-33d2-4a97-a558-5045d51846c7.png)|
+|:--:|
+|<b>US03.01.01: Click on ingredient 1</b>|
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195646643-7a02151f-cc50-4316-9184-08c7da87c7ef.png)
+|![image](https://user-images.githubusercontent.com/74224539/195646643-7a02151f-cc50-4316-9184-08c7da87c7ef.png)|
+|:--:|
+|<b>US03.01.01: type in amount and click add</b>|
   </td>
   <td>
 </table>
