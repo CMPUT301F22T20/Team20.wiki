@@ -92,3 +92,32 @@ This is the user interface mockups for the app.
 
 
 # Shopping List
+
+<table>
+  <tr> 
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651244-31e2667a-0005-4eab-9ecb-094ad7dd8bdd.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651364-527de039-e721-4496-b638-948b92304842.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651460-5c15cff1-c8df-4a1b-acce-519768a52480.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651616-3e7388d0-5f10-4418-a4c4-4ade3d0240df.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651682-9bcd8ee9-293c-48d8-82ef-f5ce12ee0fe4.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195651745-e122357f-c3d4-4557-bd1c-fd6d2181e36f.png)
+  </td>
+  <td>
+</table>
