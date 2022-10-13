@@ -38,7 +38,21 @@ This is the user interface mockups for the app.
 ![Recipes Storyboard Sequence](https://user-images.githubusercontent.com/114539416/195503557-68065e37-dd15-4c41-8c7e-0656d0641ce2.PNG)
 
 # Meal Plan
+<table>
+  <tr> 
+  <td>
+
 ![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)
+  </td>
+  <td>
+
+![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png)
+  </td>
+  <td>
+![image](https://user-images.githubusercontent.com/74224539/195642430-b1a6c1dd-02f8-43cd-a278-e7afedef103c.png)
+  </td>
+  <td>
+</table>
 
 
 # Shopping List
