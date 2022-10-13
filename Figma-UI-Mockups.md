@@ -8,25 +8,17 @@ This is the user interface mockups for the app.
 - Bottom bar should be present in all main list view pages
 
 # Ingredient Storage
-<table>
-  <tr> 
-  <td>
+
 ![View list of ingredients](https://user-images.githubusercontent.com/77371755/195726256-7348f496-d5b0-400f-b2a8-ada26fd6a471.png)
-  </td>
-  <td>
+
 ![False](https://user-images.githubusercontent.com/77371755/195726317-7f23afcf-b64c-472c-869d-67301a6715bd.png)
-  </td>
-  <td>
+ 
 ![expand clicked ingredient](https://user-images.githubusercontent.com/77371755/195726374-a7774220-ddb6-4426-aa63-48e555f8ee59.png)
-  </td>
-  <td>
+ 
 ![True](https://user-images.githubusercontent.com/77371755/195726411-7f9a52d4-0234-479d-9e9a-5402b5cce769.png)
-  </td>
-  <td>
+  
 ![Sort ingredients (asc)](https://user-images.githubusercontent.com/77371755/195726458-c4c4db45-32f6-46b9-9a1f-515a0da36763.png)
-  </td>
-  <td>
-</table>  
+ 
 ![sort ingredients (descending)](https://user-images.githubusercontent.com/77371755/195726475-89176010-f76e-4b9e-a81c-738b9701642b.png)
 
 # Recipes
