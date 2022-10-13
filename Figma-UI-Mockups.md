@@ -86,6 +86,7 @@ This is the user interface mockups for the app.
   <td>
 
 </table>
+![image](https://user-images.githubusercontent.com/74224539/195647505-a84b015e-b84d-440d-b508-e8a51a915762.png)
 
 
 # Shopping List
