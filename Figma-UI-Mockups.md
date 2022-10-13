@@ -62,10 +62,12 @@ This is the user interface mockups for the app.
   </td>
   <td>
 </table>
+
 <table>
   <tr> 
   <td>
-![image](https://user-images.githubusercontent.com/74224539/195644120-7df68a47-7cf1-44f6-aede-5331947d7ee4.png)
+
+![image](https://user-images.githubusercontent.com/74224539/195644510-cde51659-eeb1-4510-b5b9-b607cad70e5f.png)
 
   </td>
   <td>
