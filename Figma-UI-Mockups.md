@@ -42,7 +42,9 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)
+|![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)|
+|:--:|
+|<b>Meal plan page</b>|
   </td>
   <td>
 
