@@ -42,33 +42,28 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-|![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)|
-|:--:|
-|<b>Meal plan page</b>|
+![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)
+
   </td>
   <td>
 
-|![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png "us03.01.01 click on +")|
-|:--:|
-|<b>US03.01.01: Click on +</b>|
+![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png "us03.01.01 click on +")
+
   </td>
   <td>
 
-|![image](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)|
-|:--:|
-|<b>US03.01.01: Click on Add ingredient </b>|
+![image](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)
+
   </td>
   <td>
 
-|![image](https://user-images.githubusercontent.com/74224539/195642668-1573fd1c-33d2-4a97-a558-5045d51846c7.png)|
-|:--:|
-|<b>US03.01.01: Click on ingredient 1</b>|
+![image](https://user-images.githubusercontent.com/74224539/195642668-1573fd1c-33d2-4a97-a558-5045d51846c7.png)
+
   </td>
   <td>
 
-|![image](https://user-images.githubusercontent.com/74224539/195646643-7a02151f-cc50-4316-9184-08c7da87c7ef.png)|
-|:--:|
-|<b>US03.01.01: type in amount and click add</b>|
+![image](https://user-images.githubusercontent.com/74224539/195646643-7a02151f-cc50-4316-9184-08c7da87c7ef.png)
+
   </td>
   <td>
 </table>
