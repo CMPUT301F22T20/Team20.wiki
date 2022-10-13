@@ -122,4 +122,4 @@ This is the user interface mockups for the app.
   <td>
 </table>
 
-![image](https://user-images.githubusercontent.com/74224539/195651955-ed2eea1b-e2f1-4e78-89a1-9999a05cd7e4.png)
+![image](https://user-images.githubusercontent.com/74224539/195652364-84dd8b05-0927-41a9-8354-e26b6523f4a1.png)
