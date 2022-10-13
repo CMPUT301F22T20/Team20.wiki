@@ -65,11 +65,13 @@ This is the user interface mockups for the app.
 <table>
   <tr> 
   <td>
-![image](https://user-images.githubusercontent.com/74224539/195642840-9809a3c5-a04a-4eb1-8bdc-7baf6b667299.png)
+![image](https://user-images.githubusercontent.com/74224539/195644120-7df68a47-7cf1-44f6-aede-5331947d7ee4.png)
+
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642951-bf570b58-e5dd-4d32-bd33-59dddb15b4cc.png)
+![image](https://user-images.githubusercontent.com/74224539/195644220-78818917-ab69-43b8-a403-b4820b9540d8.png)
+
   </td>
   <td>
 
