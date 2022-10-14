@@ -51,6 +51,7 @@ This is the user interface mockups for the app.
  </tr>
 </table>
 
+![Ingredients](https://user-images.githubusercontent.com/77371755/195781341-abe9be3d-3f2d-4014-ad69-0855c977c0b8.png)
 
 
 # Recipes
