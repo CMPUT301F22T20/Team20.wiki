@@ -12,9 +12,13 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![View list of ingredients](https://user-images.githubusercontent.com/77371755/195726256-7348f496-d5b0-400f-b2a8-ada26fd6a471.png)
-  </td>
-  <td>
+![blank ingredients](https://user-images.githubusercontent.com/77371755/195768282-11e457f5-a522-4b08-bb4c-80e17ddc588b.png)
+ </td>
+ <td>
+
+![ingredients list](https://user-images.githubusercontent.com/77371755/195768424-5c97baf0-9d92-48f6-97c0-88b2f0313113.png)
+</td>
+ <td>
 
 ![False](https://user-images.githubusercontent.com/77371755/195726317-7f23afcf-b64c-472c-869d-67301a6715bd.png)
  </td>
