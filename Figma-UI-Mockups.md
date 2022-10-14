@@ -7,6 +7,16 @@ This is the user interface mockups for the app.
   - If we have less information we can put it in an expand under the row
 - Bottom bar should be present in all main list view pages
 
+# Main Screen
+<table>
+  <tr> 
+  <td>
+
+![Main Menu](https://user-images.githubusercontent.com/114539416/195773959-ede04157-3184-45ca-899c-574e60c35f17.png)
+ </td>
+ </tr>
+</table>
+
 # Ingredient Storage
 <table>
   <tr> 
@@ -34,10 +44,14 @@ This is the user interface mockups for the app.
 
 ![Sort ingredients (asc)](https://user-images.githubusercontent.com/77371755/195726458-c4c4db45-32f6-46b9-9a1f-515a0da36763.png)
  </td>
+ <td>
+
+![sort ingredients (descending)](https://user-images.githubusercontent.com/77371755/195726475-89176010-f76e-4b9e-a81c-738b9701642b.png)
+ </td>
  </tr>
 </table>
 
-![sort ingredients (descending)](https://user-images.githubusercontent.com/77371755/195726475-89176010-f76e-4b9e-a81c-738b9701642b.png)
+
 
 # Recipes
 <table>
