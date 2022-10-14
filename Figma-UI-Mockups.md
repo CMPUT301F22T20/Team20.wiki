@@ -191,6 +191,7 @@ This is the user interface mockups for the app.
 
 # Storyboard
 
-![Storyboard](https://user-images.githubusercontent.com/74224539/195923537-289037ba-0438-4e1a-8edc-2adab25de87a.png)
+
+<img width="9639" alt="Storyboard (1)" src="https://user-images.githubusercontent.com/74224539/195926937-cf21f5e9-c739-4373-bbee-c07fc0b89b6e.png">
 
 
