@@ -95,19 +95,19 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)
+![main](https://user-images.githubusercontent.com/74224539/195641535-cdc0dc98-57e7-44cd-8ebe-5ed96d9788c0.png)
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png "us03.01.01 click on +")
+![add meal plan](https://user-images.githubusercontent.com/74224539/195642270-fa9d0c6b-52c8-4d3d-8d14-18a31d5c203b.png)
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)
+![add ingredient](https://user-images.githubusercontent.com/74224539/195642596-62e335d1-6893-4ae6-aad3-45602a2295b3.png)
   </td>
   <td>
 
-![image](https://user-images.githubusercontent.com/74224539/195762079-5bc4193e-6a8a-4399-bd31-0860d7683ee7.png)
+![ingredient amount](https://user-images.githubusercontent.com/74224539/195762079-5bc4193e-6a8a-4399-bd31-0860d7683ee7.png)
   </td>
   <td>
 
@@ -152,7 +152,7 @@ This is the user interface mockups for the app.
   </tr>
 </table>
 
-![image](https://user-images.githubusercontent.com/74224539/195762800-f53f1bdc-cda2-45b3-b300-2911dab83094.png)
+![Meal Plan](https://user-images.githubusercontent.com/74224539/195924514-739d1b83-3775-45ce-bb65-b78b37920045.png)
 
 
 
@@ -187,7 +187,7 @@ This is the user interface mockups for the app.
   </tr>
 </table>
 
-![image](https://user-images.githubusercontent.com/74224539/195763087-b3623067-7d6e-4b41-8ce8-2fc87f080072.png)
+![Shopping List](https://user-images.githubusercontent.com/74224539/195763087-b3623067-7d6e-4b41-8ce8-2fc87f080072.png)
 
 # Storyboard
 
