@@ -41,33 +41,40 @@ This is the user interface mockups for the app.
 
 # Recipes
 <table>
-  <tr> 
+  <tr>
   <td>
    
-![Recipe List](https://user-images.githubusercontent.com/114539416/195503407-67e19bfb-afa7-40cb-b604-c40264fbe46b.png)
+![Empty Recipe List](https://user-images.githubusercontent.com/114539416/195772857-b720c533-91d0-4197-afd4-2876e1fee43d.png)
+  </td>
+  <td>
+   
+![Recipe List](https://user-images.githubusercontent.com/114539416/195772886-0f2cc435-efd9-42e1-a627-6e8ff28d1ea4.png)
   </td>
   <td>
   
-![Add Recipe](https://user-images.githubusercontent.com/114539416/195503430-e9b07fc7-4bc5-4a53-bc3a-6471d2383005.png)
+![Add Recipe](https://user-images.githubusercontent.com/114539416/195772904-2ca7498d-d012-46eb-8020-aec2f3de14ce.png)
   </td>
   <td>
 
-![Recipe Details](https://user-images.githubusercontent.com/114539416/195503454-8b375cef-903d-4678-84a4-5ab97791b5ac.png)
+![Add Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/195773133-86c77cff-e810-47b5-b9a0-1f3ee3e12b32.png)
   </td>
   <td>
 
-![Edit Recipe](https://user-images.githubusercontent.com/114539416/195503495-054f82c7-d550-4c05-b1ee-2fd580e40aae.png)
+![Recipe Details](https://user-images.githubusercontent.com/114539416/195772987-7e47d490-5ad7-4448-84f5-aa817d12449a.png)
   </td>
   <td>
 
-![Add Recipe Ingredient](https://user-images.githubusercontent.com/114539416/195503534-9c001b27-de34-4551-9b92-84ae52e7e65b.png)
+![Edit Recipe](https://user-images.githubusercontent.com/114539416/195773006-d5c376ab-3d8b-4493-b002-58ed6feeaf13.png)
   </td>
   <td>
 
-![Recipes Storyboard Sequence](https://user-images.githubusercontent.com/114539416/195503557-68065e37-dd15-4c41-8c7e-0656d0641ce2.PNG)
+![Edit Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/195773069-c2a061d2-d684-49c4-a78c-b1cababdfb3c.png)
   </td>
   </tr>
 </table>
+
+![Recipes Storyboard Sequence](https://user-images.githubusercontent.com/114539416/195773533-c1d7ef36-3589-42b7-a4b5-ab09c200eb72.PNG)
+
 
 # Meal Plan
 <table>
