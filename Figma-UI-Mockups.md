@@ -127,7 +127,22 @@ This is the user interface mockups for the app.
 
 </table>
 
-![image](https://user-images.githubusercontent.com/74224539/195647636-fcefa572-32d2-42c6-b1c0-2d9fda85d576.png)
+<table>
+<tr>
+<td>
+
+![image](https://user-images.githubusercontent.com/74224539/195762583-cb6e15f7-2c89-4916-882a-8d4c711c9645.png)
+
+</td>
+<td>
+
+![image](https://user-images.githubusercontent.com/74224539/195762651-f4735487-3350-4c1b-a88b-4cb76de514b3.png)
+
+</td>
+<td>
+</table>
+
+![image](https://user-images.githubusercontent.com/74224539/195762800-f53f1bdc-cda2-45b3-b300-2911dab83094.png)
 
 
 
@@ -162,4 +177,8 @@ This is the user interface mockups for the app.
   <td>
 </table>
 
-![image](https://user-images.githubusercontent.com/74224539/195652364-84dd8b05-0927-41a9-8354-e26b6523f4a1.png)
+![image](https://user-images.githubusercontent.com/74224539/195763087-b3623067-7d6e-4b41-8ce8-2fc87f080072.png)
+
+
+
+
