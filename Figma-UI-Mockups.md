@@ -185,7 +185,7 @@ This is the user interface mockups for the app.
 
 ![image](https://user-images.githubusercontent.com/74224539/195651745-e122357f-c3d4-4557-bd1c-fd6d2181e36f.png)
   </td>
-  <td>
+  </tr>
 </table>
 
 ![image](https://user-images.githubusercontent.com/74224539/195763087-b3623067-7d6e-4b41-8ce8-2fc87f080072.png)
