@@ -32,6 +32,7 @@ This is the user interface mockups for the app.
  </td>
  </tr>
 </table>
+
 ![sort ingredients (descending)](https://user-images.githubusercontent.com/77371755/195726475-89176010-f76e-4b9e-a81c-738b9701642b.png)
 
 # Recipes
@@ -57,10 +58,12 @@ This is the user interface mockups for the app.
 
 ![Add Recipe Ingredient](https://user-images.githubusercontent.com/114539416/195503534-9c001b27-de34-4551-9b92-84ae52e7e65b.png)
   </td>
-  </tr>
-</table>
+  <td>
 
 ![Recipes Storyboard Sequence](https://user-images.githubusercontent.com/114539416/195503557-68065e37-dd15-4c41-8c7e-0656d0641ce2.PNG)
+  </td>
+  </tr>
+</table>
 
 # Meal Plan
 <table>
