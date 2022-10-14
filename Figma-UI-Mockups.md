@@ -190,9 +190,7 @@ This is the user interface mockups for the app.
 ![image](https://user-images.githubusercontent.com/74224539/195763087-b3623067-7d6e-4b41-8ce8-2fc87f080072.png)
 
 # Storyboard
-![Storyboard](https://user-images.githubusercontent.com/114539416/195881542-38cf94e9-2db3-4375-8cf1-e315158c924f.png)
 
-
-
+![Storyboard](https://user-images.githubusercontent.com/74224539/195923537-289037ba-0438-4e1a-8edc-2adab25de87a.png)
 
 
