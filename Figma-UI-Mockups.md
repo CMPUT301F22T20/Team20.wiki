@@ -79,11 +79,11 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![Add Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/77371755/199898839-7654233b-58ed-4fe8-839d-8ebe44eb6836.png)
+![Add Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/200076687-eb49eac0-d0b7-4de2-b68d-4fde31e1b80a.png)
   </td>
   <td>
 
-![Recipe Details](https://user-images.githubusercontent.com/114539416/195772987-7e47d490-5ad7-4448-84f5-aa817d12449a.png)
+![Recipe Details](https://user-images.githubusercontent.com/114539416/200076341-6150fede-cea3-45f6-a38d-6964c378a680.png)
   </td>
   <td>
 
@@ -91,12 +91,12 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![Edit Recipe_ Recipe Ingredient (2)](https://user-images.githubusercontent.com/77371755/199899231-e8e06a76-640c-47c0-b934-949a9d34d608.png)
+![Edit Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/200076508-6f21ef62-b83a-46de-90b1-fe422944d401.png)
   </td>
   </tr>
 </table>
 
-![recipe](https://user-images.githubusercontent.com/77371755/199900113-7a0f750e-11be-46d2-b506-ebd99a2d7df0.png)
+![Recipes Story Board](https://user-images.githubusercontent.com/114539416/200076767-655c0096-e6a2-4c13-a17b-6d1b2c7a9160.png)
 
 
 # Meal Plan
