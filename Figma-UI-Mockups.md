@@ -22,11 +22,12 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![blank ingredients](https://user-images.githubusercontent.com/77371755/195768282-11e457f5-a522-4b08-bb4c-80e17ddc588b.png)
+![empty list](https://user-images.githubusercontent.com/77371755/199857828-2041368c-31b8-468f-a107-74b27c59e47e.png)
  </td>
  <td>
 
-![ingredients list](https://user-images.githubusercontent.com/77371755/195768424-5c97baf0-9d92-48f6-97c0-88b2f0313113.png)
+![View list of ingredients (1)](https://user-images.githubusercontent.com/77371755/199857871-bbc6e633-8fc9-4fca-9d17-377d458e4e86.png)
+
 </td>
  <td>
 
@@ -34,7 +35,7 @@ This is the user interface mockups for the app.
  </td>
  <td>
 
-![expand clicked ingredient](https://user-images.githubusercontent.com/77371755/195726374-a7774220-ddb6-4426-aa63-48e555f8ee59.png)
+![expand clicked ingredient](https://user-images.githubusercontent.com/77371755/199858010-c6858e8c-aa9d-4d65-aa5c-3f197c55d642.png)
  </td>
  <td>
 
@@ -42,11 +43,7 @@ This is the user interface mockups for the app.
  </td>
  <td>
 
-![Sort ingredients (asc)](https://user-images.githubusercontent.com/77371755/195726458-c4c4db45-32f6-46b9-9a1f-515a0da36763.png)
- </td>
- <td>
-
-![sort ingredients (descending)](https://user-images.githubusercontent.com/77371755/195726475-89176010-f76e-4b9e-a81c-738b9701642b.png)
+![sort list of ingredients](https://user-images.githubusercontent.com/77371755/199858123-8af77b4f-7b55-4294-bde7-413076dc6880.png)
  </td>
  </tr>
 </table>
