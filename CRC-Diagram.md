@@ -51,7 +51,13 @@ This is the CRC diagram for our meal planning mobile application that allows one
 
 <img width="793" alt="Screen Shot 2022-10-13 at 7 51 01 PM" src="https://user-images.githubusercontent.com/77754884/195743690-f0aed5a8-4c75-4671-abab-08c6a1d474e0.png">
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-43ea38a0-7fff-4897-881b-e208840a5d0d"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+TemplateClass
+--
+Responsibilities:a | Collaborators:Other classes involved in a
+
+</div><br /><br /></b>
 
 
 [CMPUT 301 Project CRC Cards.pdf](https://github.com/CMPUT301F22T20/Team20/files/9781701/CMPUT.301.Project.CRC.Cards.pdf)
