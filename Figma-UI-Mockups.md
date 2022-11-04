@@ -202,6 +202,7 @@ This is the user interface mockups for the app.
 
 # Storyboard
 
-![StoryBoard-Dark](https://user-images.githubusercontent.com/74224539/195928054-77302d69-927d-4a98-b3a2-48694cac616b.png)
+
+![NOV4 storyboard](https://user-images.githubusercontent.com/77371755/199909721-2b7494f0-d79d-4b84-abf3-d2ac1576e33e.png)
 
 
