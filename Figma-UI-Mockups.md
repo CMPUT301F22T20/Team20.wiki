@@ -108,72 +108,85 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![Completed Meal Plan](https://user-images.githubusercontent.com/114539416/202873061-35bd35cb-652c-4740-b993-2d1333a539f6.png)
+![Completed Meal Plan](https://user-images.githubusercontent.com/114539416/203232922-5b86201c-860f-483d-8ab4-4c531be27b52.png)
   </td>
   <td>
 
-![Completed Meal Plan - Swipe Left](https://user-images.githubusercontent.com/114539416/202873068-4ea08333-6928-45cd-b2af-4aec525a8a5d.png)
+![Completed Meal Plan - Swipe Left](https://user-images.githubusercontent.com/114539416/203232970-cedd19bd-f3c5-48ac-bbd9-8c1f1094b0f6.png)
   </td>
   <td>
 
-![Create Meal Plan](https://user-images.githubusercontent.com/114539416/202873010-cee61312-d6f7-4fdb-9269-5733ddbb2c7e.png)
+![Meal Plan - Deleted Recipe](https://user-images.githubusercontent.com/114539416/203234409-94ca5f6b-0864-492a-90b0-de51d1883181.png)
   </td>
   <td>
 
-![Empty Meal Plan](https://user-images.githubusercontent.com/114539416/202873075-4a2b9ea0-926f-42e4-ab3b-6f200fc3aad0.png)
+![Completed Meal Plan - Deleted Day](https://user-images.githubusercontent.com/114539416/203233049-20bcf7b5-aa59-4ccc-9e38-faf8d54e5f4f.png)
   </td>
   <td>
 
-![Select Ingredient](https://user-images.githubusercontent.com/114539416/202873083-fa57df72-74bb-49b3-b212-1045ae4a3852.png)
+![Completed Meal Plan - Add Day](https://user-images.githubusercontent.com/114539416/203233219-13616eb9-e392-4412-ac91-6a4e6fe05c35.png)
   </td>
   </tr>
 
   <tr>
   <td>
 
-![Scale Ingredient](https://user-images.githubusercontent.com/114539416/202873107-aa4d4052-afa2-4315-9dbd-2966b95ae521.png)
+![Add to Meal Plan](https://user-images.githubusercontent.com/114539416/203233112-725fd5c3-557f-4597-b279-670416a9eb4c.png)
   </td>
   <td>
 
-![Meal Plan - Added Ingredient](https://user-images.githubusercontent.com/114539416/202873116-3ec1553d-fb07-49f8-9e3c-791d9e9f1f7c.png)
+![Create Meal Plan](https://user-images.githubusercontent.com/114539416/203233327-c4c6997e-2b1f-45be-a784-3a3e26f0b6cf.png)
   </td>
   <td>
 
  
-![Select Recipe](https://user-images.githubusercontent.com/114539416/202873122-aa141ed9-c16b-4d2b-abdf-560e43e9ac93.png)
+![Select Date](https://user-images.githubusercontent.com/114539416/203233349-88b5c919-5842-415c-b3af-eff316b5dd7c.png)
  </td>
   <td>
 
-![Scale Recipe](https://user-images.githubusercontent.com/114539416/202873137-1208a4c7-63d5-4dac-bbb5-c51ff73a575d.png)
+![Empty Meal Plan](https://user-images.githubusercontent.com/114539416/203233380-b0818fc5-4718-4c06-9370-0c37c154c2ad.png)
  </td>
   <td>
 
-![Meal Plan - Added Recipe](https://user-images.githubusercontent.com/114539416/202873144-29fd534d-9dd1-41c9-8bf5-3052c8adb979.png)
+![Select Ingredient](https://user-images.githubusercontent.com/114539416/203233416-bed38ef7-b892-489f-8475-a4b6be50b1a9.png)
 </td>
 <td>
 
-![Edit Recipe](https://user-images.githubusercontent.com/114539416/202873155-602dd9f1-835d-4185-8de9-ed6a3bae202a.PNG)
+![Scale Ingredient](https://user-images.githubusercontent.com/114539416/203233445-d01f4c1d-f50f-4fe3-b05c-7406eef22935.png)
  </td>
  </tr>
 
   <tr>
   <td>
 
-![Meal Plan - Deleted Recipe](https://user-images.githubusercontent.com/114539416/202873173-a293d313-18d2-4125-a498-fda406e58cbd.png)
+![Meal Plan - Added Ingredient](https://user-images.githubusercontent.com/114539416/203233497-6e325936-ae80-44b1-946e-91147b986169.png)
   </td>
   <td>
 
-![Meal Plan - Scaled Recipe](https://user-images.githubusercontent.com/114539416/202873184-b6fcf0ad-e14a-4f87-8926-bf24a260f646.png)
+![Select Recipe](https://user-images.githubusercontent.com/114539416/203233535-e58cfaea-f1bf-48c6-8b32-d392eab4b371.png)
   </td>
   <td>
 
-![Meal Plan - Deleted Day](https://user-images.githubusercontent.com/114539416/202873185-d1cebf49-7880-42a3-b973-48c34af1d8fd.png)
+![Scale Recipe](https://user-images.githubusercontent.com/114539416/203233564-62deb225-888e-40f7-8803-6518d0e10592.png)
+  </td>
+  <td>
+
+![Meal Plan - Added Recipe](https://user-images.githubusercontent.com/114539416/203233672-9dbce141-3688-4691-a033-cc809af29ca7.png)
+  </td>
+  <td>
+
+![Edit Recipe](https://user-images.githubusercontent.com/114539416/203233919-6c1ab75f-fe57-45ed-bef7-52f6c75fe93d.PNG)
+  </td>
+  <td>
+
+![Meal Plan - Scaled Recipe](https://user-images.githubusercontent.com/114539416/203234062-03476c7c-3748-44b0-b083-992883a2c926.png)
   </td>
   </tr>
 </table>
 
 
-![Meal Plan Story Board](https://user-images.githubusercontent.com/114539416/202873191-94c6179a-c967-46d0-a61d-f7714df2295b.png)
+![Meal Plan Story Board](https://user-images.githubusercontent.com/114539416/203234081-63ce114e-48d6-4781-80ae-1eeb7afd8f35.png)
+
 
 
 
