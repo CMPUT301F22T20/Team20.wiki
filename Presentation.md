@@ -1,9 +1,9 @@
 ### INSTRUCTIONS
-1. Present the team
-2. Tell the story behind your app, what makes it **unique**
-  2.1 You can spend more time on this
-3. Questions might be asked while presenting to test some corner cases
-  3.1 Just present what we have built, hope for the best
+- Present the team
+- Tell the story behind your app, what makes it **unique**
+  - You can spend more time on this
+- Questions might be asked while presenting to test some corner cases
+  - Just present what we have built, hope for the best
 
 #### NOTES
 - 10 minutes long
