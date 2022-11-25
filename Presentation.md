@@ -9,9 +9,9 @@
 - Test on the projector to see that this is working (USB-C connector to HDMI ?)
 - 2 people present to make it more efficient, one half each (?)
 - Presentation is marked by various TAs and the instructor
-- MAKE IT ENGAGING ! :)
+- MAKE IT ENGAGING! :)
 
 ### SCRIPT
 
 #### MOTIVATION
-Our TA sam says that "People eat a lot"... this is why we built our application.
+Our TA sam says that _"People eat a lot"_... this is why we built our application.
