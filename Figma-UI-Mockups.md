@@ -12,7 +12,7 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![Main Menu](https://user-images.githubusercontent.com/114539416/195773959-ede04157-3184-45ca-899c-574e60c35f17.png)
+![Main Menu](https://user-images.githubusercontent.com/114539416/204120642-6d5909e6-09d8-43ec-9511-537ce160c085.png)
  </td>
  </tr>
 </table>
