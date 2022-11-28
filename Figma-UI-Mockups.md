@@ -117,15 +117,11 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![Completed Meal Plan](https://user-images.githubusercontent.com/114539416/204209881-a1b8296f-1235-4199-9185-6ea2505e9092.png)
+![Meal Plan Main](https://user-images.githubusercontent.com/114539416/204382026-ed9a2377-059e-4213-8dc1-a2d6674095d4.png)
   </td>
   <td>
 
-![Completed Meal Plan - Swipe Left](https://user-images.githubusercontent.com/114539416/204209901-189436c2-f49e-4f46-a5a5-6c7b87a6f58f.png)
-  </td>
-  <td>
-
-![Completed Meal Plan - Deleted Day](https://user-images.githubusercontent.com/114539416/204209956-4ba90c69-23b9-4aeb-aa15-7f88d30331b7.png)
+![Meal Plan Deleted Day](https://user-images.githubusercontent.com/114539416/204382072-55785d1e-a84c-4395-b744-cee5576bab1e.png)
   </td>
   <td>
 
@@ -135,16 +131,16 @@ This is the user interface mockups for the app.
 
 ![Add to Meal Plan](https://user-images.githubusercontent.com/114539416/204210041-47e17a43-536b-4a50-abaf-76f4a2933731.png)
   </td>
+  <td>
+
+![Add Day](https://user-images.githubusercontent.com/114539416/204382189-cb4b5605-1ea7-4ae2-9c65-8da1173cac8d.png)
+  </td>
   </tr>
 
   <tr>
   <td>
 
-![Add Day](https://user-images.githubusercontent.com/114539416/204210148-f40c7241-7f2e-4289-aaf8-d89179ca275b.png)
-  </td>
-  <td>
-
-![Completed Meal Plan - Add Day](https://user-images.githubusercontent.com/114539416/204210190-7ff70735-ed9d-49e3-b601-d0889483a421.png)
+![Meal Plan Added Day](https://user-images.githubusercontent.com/114539416/204382227-603cc0c4-81e9-42d6-90a9-24a266810091.png)
   </td>
   <td>
 
@@ -152,27 +148,27 @@ This is the user interface mockups for the app.
   </td>
   <td>
 
-![Empty Meal Plan](https://user-images.githubusercontent.com/114539416/204210239-6e4a2b39-d885-4bcc-b2cb-49b0345688f3.png)
- </td>
+![Empty Meal Plan](https://user-images.githubusercontent.com/114539416/204382332-0ce33e19-3c0b-41de-b01d-b08f338fd953.png)
+  </td>
   <td>
 
 ![Select Ingredient](https://user-images.githubusercontent.com/114539416/204210279-d7653f67-cdef-4078-a9a4-cc9134064e6b.png)
+ </td>
+  <td>
+
+![Add New Ingredient](https://user-images.githubusercontent.com/114539416/204210328-e90956a1-517c-45d2-8c6c-ab15a25a57d9.png)
  </td>
   </tr>
 
   <tr>
   <td>
 
-![Add New Ingredient](https://user-images.githubusercontent.com/114539416/204210328-e90956a1-517c-45d2-8c6c-ab15a25a57d9.png)
-  </td>
-  <td>
-
 ![Scale Ingredient](https://user-images.githubusercontent.com/114539416/204210421-4bdf6373-82f4-4b92-b0df-f07122bb250c.png)
- </td>
+  </td>
   <td>
 
-![Meal Plan - Added Ingredient](https://user-images.githubusercontent.com/114539416/204210446-f1617eec-40f1-414e-958a-871e7886fc60.png)
-  </td>
+![Meal Plan Added Ingredient](https://user-images.githubusercontent.com/114539416/204382447-2f41799d-a389-4478-a0f9-fe7669b51818.png)
+ </td>
   <td>
 
 ![Select Recipe](https://user-images.githubusercontent.com/114539416/204210478-b80a4fb9-7192-476e-b4c6-83fb1b7ac2ca.png)
@@ -181,13 +177,13 @@ This is the user interface mockups for the app.
 
 ![Scale Recipe](https://user-images.githubusercontent.com/114539416/204210514-1e0bb3c1-c6b0-4527-8552-25578b24a36e.png)
   </td>
+  <td>
+
+![Meal Plan Added Recipe](https://user-images.githubusercontent.com/114539416/204382517-cc591f27-4c66-4b59-b09a-5a2326426f21.png)
+  </td>
   </tr>
 
   <tr>
-  <td>
-
-![Meal Plan - Added Recipe](https://user-images.githubusercontent.com/114539416/204210536-68e5b507-4029-424e-a32e-31218621e3d4.png)
-  </td>
   <td>
 
 ![Recipe Details](https://user-images.githubusercontent.com/114539416/204210796-8d354ab0-c2b6-4a19-9269-f714b0a4a923.png)
@@ -196,27 +192,13 @@ This is the user interface mockups for the app.
 
 ![Scale Recipe (1)](https://user-images.githubusercontent.com/114539416/204210857-01e9dd80-a522-4a39-be14-fd836ae333de.png)
   </td>
-  <td>
-
-![Meal Plan - Scale Ingredient](https://user-images.githubusercontent.com/114539416/204210915-1988be22-7e83-443c-b08f-13ce6a2c3ca8.png)
-  </td>
-  <td>
-
-![Meal Plan - Scaled Ingredient](https://user-images.githubusercontent.com/114539416/204211047-dd1b4175-1c42-486b-bfa6-59ddbf1fece7.png)
-  </td>
-  </tr>
-
-  <tr>
-  <td>
-
-![Meal Plan - Deleted Recipe](https://user-images.githubusercontent.com/114539416/204211184-00e350f3-7c95-4aa7-9618-daa91d27c313.png)
-  </td>
   </tr>
 </table>
 
 
 
-![Meal Plan Story Board](https://user-images.githubusercontent.com/114539416/204211968-2da5bb92-79f4-4b2a-8175-51572d9b0ca9.png)
+![Meal Plan Story Board](https://user-images.githubusercontent.com/114539416/204381954-71662498-e0c6-478e-bdd1-1cbd2c0345b7.png)
+
 
 
 
@@ -254,7 +236,8 @@ This is the user interface mockups for the app.
 # Storyboard
 
 
-![Food Tracker Story Board](https://user-images.githubusercontent.com/114539416/204212253-86096365-f50e-4162-bc2d-d5ce4593de88.png)
+![Food Tracker Story Board](https://user-images.githubusercontent.com/114539416/204381923-2636defc-84a0-4f87-a466-bc726386b4c7.png)
+
 
 
 
