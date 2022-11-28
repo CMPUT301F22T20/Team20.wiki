@@ -69,36 +69,47 @@ This is the user interface mockups for the app.
   <tr>
   <td>
    
-![Empty Recipe List](https://user-images.githubusercontent.com/77371755/199898757-d2e7de0f-01d7-47de-93c0-91d0c07ce911.png)
+![Empty Recipe List](https://user-images.githubusercontent.com/114539416/204208406-6456e3bd-5712-4cfb-a3be-a52b703888bc.png)
   </td>
   <td>
    
-![display recipe or sort](https://user-images.githubusercontent.com/77371755/199898772-4532df76-ddbc-44eb-b646-972f53e1f2da.png)
+![Recipe List Populated](https://user-images.githubusercontent.com/114539416/204208428-dbbb2338-d6dd-4cf7-99e9-429653c07899.png)
   </td>
   <td>
   
-![Add recipe page](https://user-images.githubusercontent.com/77371755/199899418-baf71e9f-0b53-495e-b063-907f7208896c.png)
+![Recipe List Sort](https://user-images.githubusercontent.com/114539416/204208448-bf6e5789-6abe-45d6-a865-1d892306bbaa.png)
   </td>
   <td>
 
-![Add Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/200076687-eb49eac0-d0b7-4de2-b68d-4fde31e1b80a.png)
+![Add Recipe](https://user-images.githubusercontent.com/114539416/204208504-4c34b5b2-f4fd-4c05-a860-f1d27c348265.png)
   </td>
   <td>
 
-![Recipe Details](https://user-images.githubusercontent.com/114539416/200076341-6150fede-cea3-45f6-a38d-6964c378a680.png)
+![Add Recipe Scroll Down](https://user-images.githubusercontent.com/114539416/204208541-2a860ba1-7460-4a57-9387-5eef03b8d125.png)
+  </td>
+  </tr>
+  <tr>
+  <td>
+
+![Add Recipe Ingredient](https://user-images.githubusercontent.com/114539416/204208577-1576e169-f1d2-41a5-9cc3-2f0f4d59a2c5.png)
   </td>
   <td>
 
-![Edit Recipe](https://user-images.githubusercontent.com/77371755/199899447-ddfe29fc-1f70-4fc3-82c3-ca923223b27d.png)
+![Recipe Details](https://user-images.githubusercontent.com/114539416/204208750-ebc0dcd3-b5e3-43d7-b245-ff6ce0e9f596.png)
   </td>
   <td>
 
-![Edit Recipe_ Recipe Ingredient](https://user-images.githubusercontent.com/114539416/200076508-6f21ef62-b83a-46de-90b1-fe422944d401.png)
+![Edit Recipe](https://user-images.githubusercontent.com/114539416/204208598-e2c300cd-f871-41f8-9ae0-2b10990edd2e.png)
+  </td>
+  <td>
+
+![Edit Recipe - Scroll Down](https://user-images.githubusercontent.com/114539416/204208644-eddece53-cda7-4704-a8bb-78096ae5a611.png)
   </td>
   </tr>
 </table>
 
-![Recipes Story Board](https://user-images.githubusercontent.com/114539416/200076767-655c0096-e6a2-4c13-a17b-6d1b2c7a9160.png)
+
+![Recipes Story Board](https://user-images.githubusercontent.com/114539416/204208320-cbb69ae1-422b-4ec0-b030-e4662c865c11.png)
 
 
 # Meal Plan
