@@ -40,6 +40,8 @@ This is the user interface mockups for the app.
 
 ![Add Category](https://user-images.githubusercontent.com/114539416/204207337-37933b4a-e9fe-4b2f-aa25-69175e970e2a.png)
  </td>
+ </tr>
+ <tr>
  <td>
 
 ![Expand Ingredient](https://user-images.githubusercontent.com/114539416/204207499-b8f3ff24-0a84-4587-9d98-a65ccc50be91.png)
