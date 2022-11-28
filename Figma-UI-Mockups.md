@@ -22,44 +22,44 @@ This is the user interface mockups for the app.
   <tr> 
   <td>
 
-![empty list](https://user-images.githubusercontent.com/77371755/199857828-2041368c-31b8-468f-a107-74b27c59e47e.png)
+![Empty Ingredient List](https://user-images.githubusercontent.com/114539416/204207107-48c4d863-c398-4ba2-9145-e3b1689bff93.png)
  </td>
  <td>
 
-![View list of ingredients (1)](https://user-images.githubusercontent.com/77371755/199857871-bbc6e633-8fc9-4fca-9d17-377d458e4e86.png)
+![Ingredient List](https://user-images.githubusercontent.com/114539416/204207128-21dcbf6c-99a6-4f59-8975-75ce6c4ea8e4.png)
  </td>
  <td>
 
-![add ingr category](https://user-images.githubusercontent.com/77371755/199907706-a0841aa4-d3b5-4ab8-aeb2-36a41bf85c38.png)
+![Add Ingredient Dialog](https://user-images.githubusercontent.com/114539416/204207287-43c94b12-a203-40da-9587-0fa323f6891a.png)
  </td>
  <td>
 
-![ADD something](https://user-images.githubusercontent.com/77371755/199907783-1c11583a-b2cc-4f9e-97bc-52cbdab9641f.png)
+![Add Location](https://user-images.githubusercontent.com/114539416/204207314-e0061e60-4d46-421d-ad21-bd38c8333451.png)
  </td>
  <td>
 
-![add ingr location](https://user-images.githubusercontent.com/77371755/199907950-d8789b80-8f1c-4364-981a-7d42f92ee7cb.png)
+![Add Category](https://user-images.githubusercontent.com/114539416/204207337-37933b4a-e9fe-4b2f-aa25-69175e970e2a.png)
  </td>
  <td>
 
-![False](https://user-images.githubusercontent.com/77371755/195726317-7f23afcf-b64c-472c-869d-67301a6715bd.png)
+![Expand Ingredient](https://user-images.githubusercontent.com/114539416/204207499-b8f3ff24-0a84-4587-9d98-a65ccc50be91.png)
  </td>
  <td>
 
-![expand clicked ingredient](https://user-images.githubusercontent.com/77371755/199858010-c6858e8c-aa9d-4d65-aa5c-3f197c55d642.png)
+![Deleted Ingredient](https://user-images.githubusercontent.com/114539416/204207534-8f771f3e-1834-4dfd-8098-dd6b13b65430.png)
  </td>
  <td>
 
-![True](https://user-images.githubusercontent.com/77371755/195726411-7f9a52d4-0234-479d-9e9a-5402b5cce769.png)
+![Ingredient Sort](https://user-images.githubusercontent.com/114539416/204207556-32736c90-dd8d-4c45-b07c-6f8265072251.png)
  </td>
  <td>
 
-![sort list of ingredients](https://user-images.githubusercontent.com/77371755/199858123-8af77b4f-7b55-4294-bde7-413076dc6880.png)
+![Edit Ingredient Dialog](https://user-images.githubusercontent.com/114539416/204207574-bc60cc5c-1678-4c03-a280-3c20365da8c2.png)
  </td>
  </tr>
 </table>
 
-![Screen Shot 2022-11-04 at 12 39 32 AM](https://user-images.githubusercontent.com/77371755/199908279-68a753bf-f21a-4005-ac55-48a3be57da98.png)
+![Ingredients Story Board](https://user-images.githubusercontent.com/114539416/204207235-50daf30a-b868-48d7-b1be-b97a85b6f65c.png)
 
 
 # Recipes
