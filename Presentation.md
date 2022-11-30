@@ -13,6 +13,18 @@
 - Presentation is marked by various TAs and the instructor
 - MAKE IT ENGAGING! :)
 
+#### QUESTIONS
+1. What are some features you would want to implement in the future?
+ - Login functionality to handle different users
+ - Search bar for when the user has many ingredients
+ - Dynamic groupings of ingredients based on location or category for example
+
+2. What was the most challenging part?
+ - Time constraints
+ - Understanding what the user really wants (specifying the user requirements, not a typical process where there are meetings and such)
+
+3. Cost (?) of the app?
+
 ### SCRIPT
 
 #### MOTIVATION
