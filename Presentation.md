@@ -27,5 +27,24 @@
 
 ### SCRIPT
 
-#### MOTIVATION
+#### INTRODUCTION (Ian)
 Our TA sam says that _"People eat a lot"_... this is why we built our application.
+Give an idea of what our app is, how it is useful, and why is it unique.
+
+#### SECTIONS OF OUR APP
+Give a purpose statement for each and a small flow for each of the following modules. Why would we use each section? Explain the data coming from and stored on the cloud.
+- Ingredients (Sid)
+  - UNIQUE FEATURE: Expand ingredients to save space and ensure that user only deletes ingredients that they really want to delete
+- Recipes (Elena)
+  - UNIQUE FEATURE: Show that we can add an image from the gallery or from your camera
+- Meal plan (Krizzia + Bouyan)
+  - Recipe selection (explain that these are the recipes we have made)
+  - Ingredient selection (either a new ingredient or an ingredient in storage)
+- Shopping List (Alex + Ian)
+  - UNIQUE FEATURE: Show the units conversion 
+
+#### ANSWER QUESTIONS (All)
+
+
+
+
